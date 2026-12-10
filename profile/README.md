@@ -1,5 +1,4 @@
 # ClimateClaw
-**Your AI assistant for climate research**
 
 ClimateClaw is an AI assistant developed at DKRZ (German Climate Computing Centre)
 that connects natural-language questions with climate datasets, computational
